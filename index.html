@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IArisTech</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  
+  <header class="cabecalho">
+    <h1>IArisTech Shop</h1>
+    <!--aqui tem o carrinho de compras, onde o possivel cliente pode ver quantos itens tem e o total gasto-->
+    <div class="carrinho">
+      <p>Carrinho: <span id="contador">0</span> itens</p>
+      <p>Total: R$ <span id="total">0</span></p>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <section class="secao-produtos">
+      <h2>Produtos</h2>
+
+      <div class="produtos-grid">
+        <!--aqui estão os produtos desse projeto de loja KKKKK-->
+        <article class="card-produto">
+          <img src="./img/g305.jpg" alt="Mouse Gamer">
+          <h3>Mouse Gamer Logitech G305 Lightspeed</h3>
+          <p class="preco">R$ 160</p>
+          <button class="btn-carrinho" data-preco="160">Adicionar ao carrinho</button>
+        </article>
+
+        <article class="card-produto">
+          <img src="./img/razer.jpg" alt="Teclado Mecânico">
+          <h3>Teclado Mecânico Razer BlackWidow V3</h3>
+          <p class="preco">R$ 399</p>
+          <button class="btn-carrinho" data-preco="399">Adicionar ao carrinho</button>
+        </article>
+
+        <article class="card-produto">
+          <img src="./img/razerbuds.jpg" alt="Razer Buds">
+          <h3>Razer Buds TWS</h3>
+          <p class="preco">R$ 449</p>
+          <button class="btn-carrinho" data-preco="449">Adicionar ao carrinho</button>
+        </article>
+
+        <article class="card-produto">
+          <img src="./img/lgmonitor.jpg" alt="Monitor 29 polegadas">
+          <h3>Monitor 29 Polegadas LG Ultrawide</h3>
+          <p class="preco">R$ 899</p>
+          <button class="btn-carrinho" data-preco="899">Adicionar ao carrinho</button>
+        </article>
+
+        <article class="card-produto">
+          <img src="./img/mousepadfallen1.jpg" alt="Mousepad Fallen">
+          <h3>Mousepad Fallen Grande</h3>
+          <p class="preco">R$ 59</p>
+          <button class="btn-carrinho" data-preco="59">Adicionar ao carrinho</button>
+        </article>
+
+        <article class="card-produto">
+          <img src="./img/webcambriologi.jpg" alt="Webcam UHD">
+          <h3>Webcam UHD Logitech Brio</h3>
+          <p class="preco">R$ 129</p>
+          <button class="btn-carrinho" data-preco="129">Adicionar ao carrinho</button>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>IArisTech Shop direitos reservados a alguém por aí</p>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
+
+<!--alguns botões eu tirei do UIverse (tbm tirei algumas ideias de botões ou interface de lá)-->
+
+
+<!-- VLibras -->
+
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+<script>
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>

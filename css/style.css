@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;600;700&display=swap');
+
+:root {
+  --cor-principal: #9d4edd;
+  --cor-principal-hover: #c77dff;
+  --cor-fundo: #240046;
+  --cor-card: #10002b;
+  --cor-header: #050505;
+  --cor-texto: #ffffff;
+  --cor-texto-secundario: #d6c7ff;
+  --cor-destaque: #00f5ff;
+  --cor-alerta: #ffb703;
+  --sombra-card: 0 0 25px rgba(157, 78, 221, 0.45);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, #5a189a, #240046 45%, #10002b);
+  color: var(--cor-texto);
+  font-family: 'Rajdhani', Arial, sans-serif;
+  min-height: 100vh;
+}
+
+/* Cabeçalho */
+
+.cabecalho {
+  background-color: var(--cor-header);
+  color: white;
+  padding: 22px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid var(--cor-principal);
+  box-shadow: 0 0 25px rgba(157, 78, 221, 0.5);
+}
+
+.cabecalho h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 30px;
+  letter-spacing: 2px;
+  color: var(--cor-destaque);
+  text-shadow: 0 0 12px rgba(0, 245, 255, 0.8);
+}
+
+.carrinho {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 14px;
+  text-align: right;
+  color: var(--cor-texto-secundario);
+}
+
+/* conteúdo */
+
+.conteudo {
+  padding: 40px;
+}
+
+.secao-produtos h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: var(--cor-alerta);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 12px rgba(255, 183, 3, 0.7);
+}
+
+/* grid */
+
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* cards */
+
+.card-produto {
+  background: linear-gradient(180deg, #1a0038, var(--cor-card));
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid rgba(199, 125, 255, 0.4);
+  box-shadow: var(--sombra-card);
+  transition: 0.3s;
+}
+
+.card-produto:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: var(--cor-destaque);
+  box-shadow:
+    0 0 18px rgba(0, 245, 255, 0.45),
+    0 0 35px rgba(157, 78, 221, 0.55);
+}
+
+.card-produto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  background-color: #220044;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.card-produto h3 {
+  font-family: 'Rajdhani', sans-serif;
+  margin: 15px 0 8px;
+  font-size: 23px;
+  font-weight: 700;
+  color: white;
+}
+
+.preco {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: var(--cor-destaque);
+  text-shadow: 0 0 10px rgba(0, 245, 255, 0.6);
+}
+
+/* os botões */
+
+.btn-carrinho {
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(45deg, #7b2cbf, #c77dff);
+  color: white;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(199, 125, 255, 0.5);
+}
+
+.btn-carrinho:hover {
+  background: linear-gradient(45deg, #00f5ff, #7b2cbf);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow:
+    0 0 18px rgba(0, 245, 255, 0.7),
+    0 0 30px rgba(199, 125, 255, 0.6);
+}
+
+.btn-carrinho:active {
+  transform: scale(0.95);
+}
+
+/* aqui tem uma animaçãozinha bonus que vi no uiverse */
+
+.animar {
+  animation: pulse 0.4s ease;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.15);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* footer */
+
+.rodape {
+  text-align: center;
+  padding: 20px;
+  background-color: #050505;
+  color: var(--cor-texto-secundario);
+  border-top: 3px solid var(--cor-principal);
+  margin-top: 30px;
+}
+
+/* temos aqui a responsividade */
+
+@media (max-width: 900px) {
+  .produtos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cabecalho {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .carrinho {
+    text-align: center;
+  }
+
+  .conteudo {
+    padding: 20px;
+  }
+
+  .produtos-grid {
+    grid-template-columns: 1fr;
+  }
+}
